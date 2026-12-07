@@ -20,4 +20,4 @@ python document_generator.py --template template.docx --data data/recipients.csv
 
 ## Part of
 
-[Fiore3 Automation Demos](https://github.com/aley-fiore3/fiore3-automation-demos)
+[Fiore3 Automation Demos](https://github.com/svolgere-group/fiore3-automation-demos)

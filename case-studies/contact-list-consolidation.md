@@ -101,5 +101,5 @@ I also wrote up a one-paragraph recommendation: they should pick one system as m
 
 ---
 
-*Part of the [Fiore3 Automation Demos](https://github.com/aley-fiore3/fiore3-automation-demos) repository.*
+*Part of the [Fiore3 Automation Demos](https://github.com/svolgere-group/fiore3-automation-demos) repository.*
 *Built by [Alessandra Desiderio](https://alessandradesiderio.com)*

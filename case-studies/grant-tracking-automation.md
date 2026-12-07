@@ -76,5 +76,5 @@ That last line matters. The goal of forward deployed work isn't to create a depe
 
 ---
 
-*Part of the [Fiore3 Automation Demos](https://github.com/aley-fiore3/fiore3-automation-demos) repository.*
+*Part of the [Fiore3 Automation Demos](https://github.com/svolgere-group/fiore3-automation-demos) repository.*
 *Built by [Alessandra Desiderio](https://alessandradesiderio.com)*

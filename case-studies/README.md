@@ -40,4 +40,4 @@ Every case study includes:
 
 ---
 
-*Portfolio: [alessandradesiderio.com](https://alessandradesiderio.com) · Repo: [fiore3-automation-demos](https://github.com/aley-fiore3/fiore3-automation-demos)*
+*Portfolio: [alessandradesiderio.com](https://alessandradesiderio.com) · Repo: [fiore3-automation-demos](https://github.com/svolgere-group/fiore3-automation-demos)*

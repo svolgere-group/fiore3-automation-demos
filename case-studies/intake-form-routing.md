@@ -96,5 +96,5 @@ The first three months of routing logs are also saved to a CSV so they could aud
 
 ---
 
-*Part of the [Fiore3 Automation Demos](https://github.com/aley-fiore3/fiore3-automation-demos) repository.*
+*Part of the [Fiore3 Automation Demos](https://github.com/svolgere-group/fiore3-automation-demos) repository.*
 *Built by [Alessandra Desiderio](https://alessandradesiderio.com)*

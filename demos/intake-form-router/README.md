@@ -20,4 +20,4 @@ python intake_form_router.py --input data/submissions.csv --rules config/routing
 
 ## Part of
 
-[Fiore3 Automation Demos](https://github.com/aley-fiore3/fiore3-automation-demos)
+[Fiore3 Automation Demos](https://github.com/svolgere-group/fiore3-automation-demos)

@@ -20,4 +20,4 @@ python event_data_reconciler.py --source1 data/cvent_export.csv --source2 data/a
 
 ## Part of
 
-[Fiore3 Automation Demos](https://github.com/aley-fiore3/fiore3-automation-demos)
+[Fiore3 Automation Demos](https://github.com/svolgere-group/fiore3-automation-demos)

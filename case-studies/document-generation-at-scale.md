@@ -78,5 +78,5 @@ Fixing the merge fixed the downstream calendar. That's the kind of second-order 
 
 ---
 
-*Part of the [Fiore3 Automation Demos](https://github.com/aley-fiore3/fiore3-automation-demos) repository.*
+*Part of the [Fiore3 Automation Demos](https://github.com/svolgere-group/fiore3-automation-demos) repository.*
 *Built by [Alessandra Desiderio](https://alessandradesiderio.com)*
